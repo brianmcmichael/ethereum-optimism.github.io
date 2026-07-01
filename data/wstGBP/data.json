@@ -1,0 +1,28 @@
+{
+  "name": "Wren Staked tGBP",
+  "symbol": "wstGBP",
+  "decimals": 18,
+  "description": "Wren Staked tGBP (wstGBP) is a yield-bearing wrapper for tGBP. Wrap tGBP into wstGBP to earn yield, hold, and redeem any time.",
+  "website": "https://wstgbp.com",
+  "twitter": "@wstgbp",
+  "tokens": {
+    "ethereum": {
+      "address": "0x57c3571f10767e49c9d7b60feb6c67804783b7ae"
+    },
+    "optimism": {
+      "address": "0x5355e007F4875c99e571818b28C9CC9f231D0269"
+    },
+    "base": {
+      "address": "0xEa4Fcd4dE37eC038947a6834751E71Bb8FE68fff"
+    },
+    "unichain": {
+      "address": "0x8eDe8Ab36BFED06ed6EC491a4E3ba8813C8A21a1"
+    },
+    "celo": {
+      "address": "0xbAa2F11995aDe2fAB5323fb5884Cd7331CBE575d"
+    },
+    "ink": {
+      "address": "0x8eDe8Ab36BFED06ed6EC491a4E3ba8813C8A21a1"
+    }
+  }
+}
